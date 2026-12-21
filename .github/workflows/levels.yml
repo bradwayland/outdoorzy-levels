@@ -1,0 +1,32 @@
+name: Refresh lake levels
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # every 3 hours
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: levels
+  cancel-in-progress: false
+
+jobs:
+  levels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/fetch_levels.py
+      - name: Commit
+        run: |
+          git config user.name "Outdoorzy levels"
+          git config user.email "noreply@outdoorzy.com"
+          git add data
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "Levels $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
