@@ -1,0 +1,1658 @@
+{
+"ABIT2": {
+"n": "West Central Texas Lakes at Lake Abilene",
+"lat": 32.234444444444,
+"lon": -99.888611111111,
+"st": "TX"
+},
+"AGPM5": {
+"n": "Agassiz Pool at Agassiz NWR",
+"lat": 48.325,
+"lon": -95.9869444444444,
+"st": "MN"
+},
+"ANGS2": {
+"n": "Angostura Reservoir",
+"lat": 43.34303306,
+"lon": -103.4382523,
+"st": "SD"
+},
+"ANOC1": {
+"n": "San Antonio Creek near San Antonio Reservoir",
+"lat": 37.5699722,
+"lon": -121.8487056,
+"st": "CA"
+},
+"ARHT2": {
+"n": "North Fork Little Wichita River at Lake Kickapoo",
+"lat": 33.663156,
+"lon": -98.77895,
+"st": "TX"
+},
+"ARKA1": {
+"n": "Black Warrior River at Smith Dam",
+"lat": 33.942222222222,
+"lon": -87.107777777778,
+"st": "AL"
+},
+"ARRT2": {
+"n": "Little Wichita River at Lake Arrowhead",
+"lat": 33.764268,
+"lon": -98.371717,
+"st": "TX"
+},
+"ASEN6": {
+"n": "Esopus Creek at Ashokan Reservoir East",
+"lat": 41.950277777778,
+"lon": -74.208333333333,
+"st": "NY"
+},
+"ATHT2": {
+"n": "North Texas Lakes at Lake Athens",
+"lat": 32.210555555556,
+"lon": -95.765,
+"st": "TX"
+},
+"BCLO1": {
+"n": "South Fork Licking River (OH) at Buckeye Lake near Watkins Island",
+"lat": 39.927778,
+"lon": -82.487778,
+"st": "OH"
+},
+"BCRT2": {
+"n": "West Central Texas Lakes at Brady Creek Reservoir",
+"lat": 31.138055555556,
+"lon": -99.385277777778,
+"st": "TX"
+},
+"BEAW3": {
+"n": "Beaverdam River at Beaver Dam",
+"lat": 43.44415,
+"lon": -88.845277777778,
+"st": "WI"
+},
+"BEFS2": {
+"n": "Belle Fourche Reservoir",
+"lat": 44.73665157,
+"lon": -103.6746411,
+"st": "SD"
+},
+"BEPN6": {
+"n": "Chautauqua Lake at Bemus Point",
+"lat": 42.1564,
+"lon": -79.3938,
+"st": "NY"
+},
+"BHRM8": {
+"n": "Bighorn River at Bighorn Reservoir",
+"lat": 45.3075,
+"lon": -107.95722222222,
+"st": "MT"
+},
+"BIGW4": {
+"n": "Reservoirs at Big Sandy Reservoir",
+"lat": 42.24901,
+"lon": -109.4292,
+"st": "WY"
+},
+"BKLT2": {
+"n": "Sabine River at Toledo Bend Reservoir",
+"lat": 31.196111111111,
+"lon": -93.571944444444,
+"st": "TX"
+},
+"BLBT2": {
+"n": "North Texas Lakes at Lake Bonham",
+"lat": 33.645277777778,
+"lon": -96.163888888889,
+"st": "TX"
+},
+"BLDN8": {
+"n": "Lake Ashtabula at Baldhill Dam",
+"lat": 47.036189,
+"lon": -98.081536,
+"st": "ND"
+},
+"BLFN7": {
+"n": "Pee Dee River at Blewett Falls Lake",
+"lat": 34.98277777777778,
+"lon": -79.87777777777778,
+"st": "NC"
+},
+"BLKT2": {
+"n": "West Central Texas Lakes at Oak Creek Reservoir",
+"lat": 32.040555555556,
+"lon": -100.26805555556,
+"st": "TX"
+},
+"BLRW4": {
+"n": "Reservoirs at Bull Lake Reservoir",
+"lat": 43.211,
+"lon": -109.043,
+"st": "WY"
+},
+"BNTL1": {
+"n": "Cypress Bayou Lake near Benton",
+"lat": 32.652092,
+"lon": -93.66989,
+"st": "LA"
+},
+"BOOT1": {
+"n": "South Fork Holston River above Boone Dam",
+"lat": 36.4411,
+"lon": -82.436388,
+"st": "TN"
+},
+"BOXN1": {
+"n": "Niobrara River at Box Butte Reservoir",
+"lat": 42.458611,
+"lon": -103.073611,
+"st": "NE"
+},
+"BPRC1": {
+"n": "East Walker River at Bridgeport Reservoir",
+"lat": 38.32491807,
+"lon": -119.212098,
+"st": "CA"
+},
+"BRDG1": {
+"n": "Toccoa River at Blue Ridge Dam",
+"lat": 34.881666666667,
+"lon": -84.281666666667,
+"st": "GA"
+},
+"BRTA3": {
+"n": "Verde River at Bartlett Lake",
+"lat": 33.8180973,
+"lon": -111.6318055,
+"st": "AZ"
+},
+"BRVO3": {
+"n": "Bull Run River near Bull Run Reservoir No 1",
+"lat": 45.482619,
+"lon": -122.083418,
+"st": "OR"
+},
+"BSAT2": {
+"n": "North Texas Lakes at Lake Mexia",
+"lat": 31.643611111111,
+"lon": -96.578611111111,
+"st": "TX"
+},
+"BUDT2": {
+"n": "Colorado River (TX) at Lake Buchanan",
+"lat": 30.751388888889,
+"lon": -98.418055555556,
+"st": "TX"
+},
+"BURO3": {
+"n": "Bull Run River at Bull Run Reservoir no 2",
+"lat": 45.44761985,
+"lon": -122.1489748,
+"st": "OR"
+},
+"BWLN5": {
+"n": "Bluewater Creek at Bluewater Reservoir",
+"lat": 35.2925,
+"lon": -108.11166666667,
+"st": "NM"
+},
+"CADC1": {
+"n": "Calero Creek at Calero Reservoir",
+"lat": 37.183333333333,
+"lon": -121.79111111111,
+"st": "CA"
+},
+"CALN1": {
+"n": "Calamus River at Calamus Dam",
+"lat": 41.8272222222222,
+"lon": -99.2197222222222,
+"st": "NE"
+},
+"CALT1": {
+"n": "Little Tennessee River above Calderwood Dam",
+"lat": 35.4927,
+"lon": -83.9796,
+"st": "TN"
+},
+"CAYN6": {
+"n": "Cayuga Lake at Mud Lock",
+"lat": 42.95,
+"lon": -76.733333333333,
+"st": "NY"
+},
+"CBON5": {
+"n": "Rio Grande at Caballo Lake",
+"lat": 32.896388888889,
+"lon": -107.29166666667,
+"st": "NM"
+},
+"CCRT2": {
+"n": "Champion Creek at Champion Creek Reservoir",
+"lat": 32.2815116,
+"lon": -100.8587228,
+"st": "TX"
+},
+"CCSA1": {
+"n": "Coosa River at Logan Martin Dam",
+"lat": 33.409166666667,
+"lon": -86.338055555556,
+"st": "AL"
+},
+"CCST2": {
+"n": "North Texas Lakes at Lake Cisco",
+"lat": 32.437777777778,
+"lon": -98.985277777778,
+"st": "TX"
+},
+"CDYW4": {
+"n": "Reservoirs at Buffalo Bill Reservoir",
+"lat": 44.5014,
+"lon": -109.18443,
+"st": "WY"
+},
+"CHAN7": {
+"n": "Hiwassee River above Chatuge Dam near Hayesville",
+"lat": 35.019722222222,
+"lon": -83.790833333333,
+"st": "NC"
+},
+"CHEN7": {
+"n": "Little Tennessee River at Cheoah Dam",
+"lat": 35.447777777778,
+"lon": -83.938888888889,
+"st": "NC"
+},
+"CHOT2": {
+"n": "Frio River at Choke Canyon Dam",
+"lat": 28.483611111111,
+"lon": -98.245555555556,
+"st": "TX"
+},
+"CHPS1": {
+"n": "Lake Greenwood",
+"lat": 34.172778,
+"lon": -81.903472,
+"st": "SC"
+},
+"CHSC2": {
+"n": "South Platte River at Cheesman Reservoir",
+"lat": 39.2086,
+"lon": -105.2723,
+"st": "CO"
+},
+"CKDT1": {
+"n": "Tennessee River at Chickamauga Dam",
+"lat": 35.1025,
+"lon": -85.228167,
+"st": "TN"
+},
+"CLDA3": {
+"n": "Gila River at Coolidge Dam",
+"lat": 33.17561648,
+"lon": -110.5278775,
+"st": "AZ"
+},
+"CLEN6": {
+"n": "Oneida Lake at Cleveland",
+"lat": 43.231388888889,
+"lon": -75.883055555556,
+"st": "NY"
+},
+"CLLV2": {
+"n": "New River at Claytor Dam",
+"lat": 37.074444444444,
+"lon": -80.584722222222,
+"st": "VA"
+},
+"CLRT2": {
+"n": "Morgan Creek (TX) at Lake Colorado City",
+"lat": 32.34484228,
+"lon": -100.919836,
+"st": "TX"
+},
+"CLTA1": {
+"n": "Coosa River at Lay Dam",
+"lat": 32.963611111111,
+"lon": -86.518611111111,
+"st": "AL"
+},
+"CMHT2": {
+"n": "Moss Creek at Moss Creek Lake",
+"lat": 32.24373238,
+"lon": -101.3117878,
+"st": "TX"
+},
+"CNDN6": {
+"n": "Canandaigua Lake at Canandaigua",
+"lat": 42.873222222222225,
+"lon": -77.27263888888889,
+"st": "NY"
+},
+"CNNN6": {
+"n": "West Branch Delaware River at Cannonsville Reservoir",
+"lat": 42.062777777778,
+"lon": -75.374722222222,
+"st": "NY"
+},
+"CNSN6": {
+"n": "Conesus Lake near Lakeville",
+"lat": 42.7943,
+"lon": -77.7208,
+"st": "NY"
+},
+"CODI2": {
+"n": "Crab Orchard Creek at Crab Orchard Lake near Marion 12W",
+"lat": 37.714166666666664,
+"lon": -89.14861111111111,
+"st": "IL"
+},
+"COEI1": {
+"n": "Lake Coeur d'Alene at Coeur d'Alene",
+"lat": 47.666111111111,
+"lon": -116.77055555556,
+"st": "ID"
+},
+"CREA1": {
+"n": "Coosa River at Weiss Dam",
+"lat": 34.171944444444,
+"lon": -85.753888888889,
+"st": "AL"
+},
+"CRKT1": {
+"n": "Holston River above Cherokee Dam",
+"lat": 36.166667,
+"lon": -83.495556,
+"st": "TN"
+},
+"CRTT2": {
+"n": "Little Elkhart Creek at Houston County Lake",
+"lat": 31.4068455,
+"lon": -95.601896,
+"st": "TX"
+},
+"CRXN6": {
+"n": "Seneca River at Cross Lake Near Jordan",
+"lat": 43.10013889,
+"lon": -76.49816677777778,
+"st": "NY"
+},
+"CSRC1": {
+"n": "Lower Crystal Springs Reservoir at Dam",
+"lat": 37.51527778,
+"lon": -122.3558333,
+"st": "CA"
+},
+"CTQI2": {
+"n": "Chautauqua Lake near Liverpool",
+"lat": 40.3853,
+"lon": -89.9889,
+"st": "IL"
+},
+"CVQC1": {
+"n": "Calaveras Reservoir",
+"lat": 37.49030556,
+"lon": -121.8287778,
+"st": "CA"
+},
+"CWRT2": {
+"n": "Salt Fork - Brazos River at White River Lake",
+"lat": 33.45786654,
+"lon": -101.084028,
+"st": "TX"
+},
+"DDET2": {
+"n": "Wichita River at Lake Diversion near Dundee",
+"lat": 33.815096,
+"lon": -98.933677,
+"st": "TX"
+},
+"DDMN6": {
+"n": "Mohawk River at Delta Dam",
+"lat": 43.274747,
+"lon": -75.427848,
+"st": "NY"
+},
+"DEDI1": {
+"n": "Southwest Idaho Reservoirs at Deadwood Reservoir",
+"lat": 44.31111111111111,
+"lon": -115.64833333333333,
+"st": "ID"
+},
+"DENN1": {
+"n": "Yankee Hill Reservoir",
+"lat": 40.7292,
+"lon": -96.7813,
+"st": "NE"
+},
+"DIXK2": {
+"n": "Dix River at Herrington Lake",
+"lat": 37.784444444444,
+"lon": -84.703611111111,
+"st": "KY"
+},
+"DKLI2": {
+"n": "Grassy Creek (IL) at Devils Kitchen Lake near Marion 11WSW",
+"lat": 37.64277777777778,
+"lon": -89.1025,
+"st": "IL"
+},
+"DMRW4": {
+"n": "West Fork Big Goose Creek at Dome Lake No. 1 Reservoir",
+"lat": 44.5917,
+"lon": -107.2969,
+"st": "WY"
+},
+"DNDN8": {
+"n": "Heart River at Dickinson Dam",
+"lat": 46.869722222222,
+"lon": -102.82694444444,
+"st": "ND"
+},
+"DREO3": {
+"n": "Drews Creek at Drews Reservoir",
+"lat": 42.120833,
+"lon": -120.616389,
+"st": "OR"
+},
+"DRFS2": {
+"n": "Deerfield Reservoir",
+"lat": 44.02914848,
+"lon": -103.7818652,
+"st": "SD"
+},
+"DTON1": {
+"n": "Conestoga Lake",
+"lat": 40.7647,
+"lon": -96.8458,
+"st": "NE"
+},
+"DUGT1": {
+"n": "French Broad River above Douglas Dam",
+"lat": 35.96,
+"lon": -83.535,
+"st": "TN"
+},
+"EBDN5": {
+"n": "Rio Grande at Elephant Butte Lake",
+"lat": 33.154166666667,
+"lon": -107.19111111111,
+"st": "NM"
+},
+"ECRI3": {
+"n": "Eagle Creek (IN) at Eagle Creek Reservoir",
+"lat": 39.822222222222,
+"lon": -86.3036,
+"st": "IN"
+},
+"EDNW4": {
+"n": "Reservoirs at Eden Reservoir",
+"lat": 42.21653,
+"lon": -109.37088,
+"st": "WY"
+},
+"EGLN5": {
+"n": "Cimarron River (NM) at Eagle Nest Reservoir",
+"lat": 36.531388888889,
+"lon": -105.22888888889,
+"st": "NM"
+},
+"ELVN5": {
+"n": "Rio Chama at El Vado Dam",
+"lat": 36.594166666667,
+"lon": -106.73333333333,
+"st": "NM"
+},
+"ELWO2": {
+"n": "East Cache Creek at Lake Ellsworth",
+"lat": 34.794513,
+"lon": -98.368942,
+"st": "OK"
+},
+"ERLN1": {
+"n": "Pawnee Lake",
+"lat": 40.8386,
+"lon": -96.8658,
+"st": "NE"
+},
+"EVST2": {
+"n": "West Central Texas Lakes at E. V. Spence Reservoir",
+"lat": 31.879444444444,
+"lon": -100.51694444444,
+"st": "TX"
+},
+"FALT2": {
+"n": "Rio Grande at Falcon Lake",
+"lat": 26.559722222222,
+"lon": -99.166666666667,
+"st": "TX"
+},
+"FFCQ6": {
+"n": "Rainy Lake Near Fort Frances",
+"lat": 48.64912,
+"lon": -93.32068,
+"st": "MN"
+},
+"FLDT1": {
+"n": "Tennessee River above Ft. Loudoun Dam (Lenoir City 1E)",
+"lat": 35.790556,
+"lon": -84.24,
+"st": "TN"
+},
+"FONN7": {
+"n": "Little Tennessee River at FONTANA DAM TVA",
+"lat": 35.450555555556,
+"lon": -83.805555555556,
+"st": "NC"
+},
+"FPPM4": {
+"n": "Lake Erie at Fermi Tidal Gauge",
+"lat": 41.9601,
+"lon": -83.2569,
+"st": "MI"
+},
+"FUQO2": {
+"n": "Black Bear Creek (SC OK) at Lake Fuqua",
+"lat": 34.59975,
+"lon": -97.671028,
+"st": "OK"
+},
+"GBYC2": {
+"n": "Colorado River at Granby Reservoir",
+"lat": 40.156,
+"lon": -105.84,
+"st": "CO"
+},
+"GBYT2": {
+"n": "North Texas Lakes at Lake Granbury",
+"lat": 32.374166666667,
+"lon": -97.688888888889,
+"st": "TX"
+},
+"GDDP1": {
+"n": "Central PA Dams at Glendale Lake",
+"lat": 40.697222,
+"lon": -78.5375,
+"st": "PA"
+},
+"GILN6": {
+"n": "Schoharie Creek at Gilboa Dam",
+"lat": 42.355833333333,
+"lon": -74.445,
+"st": "NY"
+},
+"GMDO2": {
+"n": "Deer Creek (OK) at Grama Lake near Meers",
+"lat": 34.772369,
+"lon": -98.736663,
+"st": "OK"
+},
+"GMRC2": {
+"n": "Blue River (CO) at Green Mountain Reservoir",
+"lat": 39.854,
+"lon": -106.2427,
+"st": "CO"
+},
+"GNSW4": {
+"n": "North Platte River at Guernsey Reservoir",
+"lat": 42.29,
+"lon": -104.7633,
+"st": "WY"
+},
+"GNVN6": {
+"n": "Seneca Lake at Geneva",
+"lat": 42.868,
+"lon": -76.941,
+"st": "NY"
+},
+"GPLT2": {
+"n": "Colorado River (TX) at Lake LBJ",
+"lat": 30.555833333333,
+"lon": -98.338055555556,
+"st": "TX"
+},
+"GRET2": {
+"n": "Salt Fork of the Red River at Greenbelt Lake",
+"lat": 35.000555555556,
+"lon": -100.89444444444,
+"st": "TX"
+},
+"GRLW4": {
+"n": "Reservoirs at Grassy Lake Reservoir",
+"lat": 44.131,
+"lon": -110.81615,
+"st": "WY"
+},
+"GSLU1": {
+"n": "Great Salt Lake above Great Salt Lake",
+"lat": 41.25521065,
+"lon": -112.496903,
+"st": "UT"
+},
+"GVHA1": {
+"n": "Tennessee River above Guntersville Dam Headwater/Pool Elevation",
+"lat": 34.4217,
+"lon": -86.3927,
+"st": "AL"
+},
+"HABW3": {
+"n": "Black River (WI) at Hatfield Dam",
+"lat": 44.4128,
+"lon": -90.7261,
+"st": "WI"
+},
+"HADT1": {
+"n": "Hiwassee River above Apalachia Dam",
+"lat": 35.168187,
+"lon": -84.297994,
+"st": "TN"
+},
+"HAVM8": {
+"n": "Milk River at Fresno Reservoir near Havre",
+"lat": 48.601111111111,
+"lon": -109.94583333333,
+"st": "MT"
+},
+"HAWT2": {
+"n": "West Central Texas Lakes at Lake Fort Phantom Hill",
+"lat": 32.596111111111,
+"lon": -99.680277777778,
+"st": "TX"
+},
+"HBDM8": {
+"n": "Madison River at Hebgen Dam near West Yellowstone",
+"lat": 44.8663917,
+"lon": -111.338781,
+"st": "MT"
+},
+"HCKN1": {
+"n": "Wagon Train Lake",
+"lat": 40.6206,
+"lon": -96.5844,
+"st": "NE"
+},
+"HCRT2": {
+"n": "North Texas Lakes at Hubbard Creek Lake",
+"lat": 32.831388888889,
+"lon": -98.9675,
+"st": "TX"
+},
+"HDMW3": {
+"n": "Rock River at Hustisford-Sinissippi Lake",
+"lat": 43.348333333333,
+"lon": -88.599444444444,
+"st": "WI"
+},
+"HEFO2": {
+"n": "Bluff Creek (Central OK) at Lake Hefner",
+"lat": 35.582833,
+"lon": -97.595597,
+"st": "OK"
+},
+"HHWM8": {
+"n": "Hungry Horse Reservoir",
+"lat": 48.3411111111111,
+"lon": -114.013333333333,
+"st": "MT"
+},
+"HIKN6": {
+"n": "West Canada Creek at Hinckley Dam",
+"lat": 43.311388888889,
+"lon": -75.108333333333,
+"st": "NY"
+},
+"HIWN7": {
+"n": "Hiwassee River above Hiwassee Dam",
+"lat": 35.150797,
+"lon": -84.178608,
+"st": "NC"
+},
+"HKMN1": {
+"n": "Stagecoach Lake",
+"lat": 40.6058,
+"lon": -96.6372,
+"st": "NE"
+},
+"HOOO1": {
+"n": "Big Walnut Creek at Hoover Pool",
+"lat": 40.10839668,
+"lon": -82.88295639,
+"st": "OH"
+},
+"HOPI1": {
+"n": "Lake Pend Oreille at Hope",
+"lat": 48.276388888889,
+"lon": -116.34638888889,
+"st": "ID"
+},
+"HRSM5": {
+"n": "Heron Lake South near Okabena",
+"lat": 43.724029,
+"lon": -95.236502,
+"st": "MN"
+},
+"HUNI3": {
+"n": "Northern Indiana Lakes at J.E. Roush Lake Dam Near Huntington (IN)",
+"lat": 40.846111111111,
+"lon": -85.468611111111,
+"st": "IN"
+},
+"HVDM8": {
+"n": "Missouri River at Helena Valley Reservoir",
+"lat": 46.638055555556,
+"lon": -111.88222222222,
+"st": "MT"
+},
+"IKLT2": {
+"n": "Colorado River (TX) at Inks Lake",
+"lat": 30.731111111111,
+"lon": -98.384722222222,
+"st": "TX"
+},
+"ILAC1": {
+"n": "Independence Lake near Truckee",
+"lat": 39.45184949,
+"lon": -120.2907588,
+"st": "CA"
+},
+"ILRM5": {
+"n": "Cloquet River at Island Lake",
+"lat": 46.9921,
+"lon": -92.2266,
+"st": "MN"
+},
+"INDN6": {
+"n": "Indian River at Indian Lake",
+"lat": 43.755555555556,
+"lon": -74.276388888889,
+"st": "NY"
+},
+"IPRT2": {
+"n": "North Fork Buffalo Creek at NF Buffalo Cr. Reservoir",
+"lat": 33.986761,
+"lon": -98.752007,
+"st": "TX"
+},
+"IRMS1": {
+"n": "Lake Murray",
+"lat": 34.051944444444,
+"lon": -81.220833333333,
+"st": "SC"
+},
+"JHSN7": {
+"n": "Walnut Creek (NC) above Lake Johnson Dam",
+"lat": 35.762718,
+"lon": -78.70558,
+"st": "NC"
+},
+"JKNG1": {
+"n": "Ocmulgee River at Jackson Lake",
+"lat": 33.32,
+"lon": -83.8425,
+"st": "GA"
+},
+"KBYT2": {
+"n": "West Central Texas Lakes above Kirby Lake",
+"lat": 32.385555555556,
+"lon": -99.731666666667,
+"st": "TX"
+},
+"KKPN6": {
+"n": "Keuka Lake at Penn Yan",
+"lat": 42.65,
+"lon": -77.076111111111,
+"st": "NY"
+},
+"KNGN1": {
+"n": "North Platte River at Kingsley Dam",
+"lat": 41.2116666666667,
+"lon": -101.671666666667,
+"st": "NE"
+},
+"KNUM5": {
+"n": "Cass Lake at Bimijiwan (Knutson) Dam",
+"lat": 47.4516666666667,
+"lon": -94.4830555555556,
+"st": "MN"
+},
+"KRAN1": {
+"n": "Olive Creek Lake",
+"lat": 40.5855,
+"lon": -96.8469,
+"st": "NE"
+},
+"LART2": {
+"n": "North Texas Lakes at Lake Arlington",
+"lat": 32.716111111111,
+"lon": -97.192222222222,
+"st": "TX"
+},
+"LBRM5": {
+"n": "South Branch Two Rivers River at Lake Bronson Dam",
+"lat": 48.722952,
+"lon": -96.634158,
+"st": "MN"
+},
+"LBWT2": {
+"n": "Pecan Bayou at Lake Brownwood",
+"lat": 31.836944444444,
+"lon": -99.003611111111,
+"st": "TX"
+},
+"LCAL1": {
+"n": "Bayou D'Arbonne at Lake Claiborne",
+"lat": 32.7408,
+"lon": -92.9031,
+"st": "LA"
+},
+"LCJT2": {
+"n": "North Texas Lakes at Lost Creek Reservoir",
+"lat": 33.243333333333,
+"lon": -98.119722222222,
+"st": "TX"
+},
+"LCLT2": {
+"n": "North Texas Lakes at Lake Pat Cleburne",
+"lat": 32.288888888889,
+"lon": -97.415,
+"st": "TX"
+},
+"LCPN7": {
+"n": "Lake Crabtree above Dam near Interstate 40",
+"lat": 35.838888888889,
+"lon": -78.782222222222,
+"st": "NC"
+},
+"LCRT2": {
+"n": "Cherokee Bayou at Lake Cherokee",
+"lat": 32.3433,
+"lon": -94.6412,
+"st": "TX"
+},
+"LCTT2": {
+"n": "West Fork San Jacinto River at Lake Conroe",
+"lat": 30.358333333333,
+"lon": -95.560833333333,
+"st": "TX"
+},
+"LFKT2": {
+"n": "Lake Fork Creek at Lake Fork",
+"lat": 32.813333333333,
+"lon": -95.527777777778,
+"st": "TX"
+},
+"LGLI2": {
+"n": "Little Grassy Creek at Little Grassy Lake near Marion 13WSW",
+"lat": 37.643055555555556,
+"lon": -89.14083333333333,
+"st": "IL"
+},
+"LHDN2": {
+"n": "Carson River at Lahontan Reservoir",
+"lat": 39.4625,
+"lon": -119.06666666667,
+"st": "NV"
+},
+"LHPT2": {
+"n": "Brazos River at Lake Alan Henry",
+"lat": 33.062777777778,
+"lon": -101.04722222222,
+"st": "TX"
+},
+"LHUO2": {
+"n": "Wildhorse Creek at Lake Humphreys",
+"lat": 34.584444,
+"lon": -97.885556,
+"st": "OK"
+},
+"LKCT2": {
+"n": "West Central Texas Lakes at Lake Coleman",
+"lat": 32.03,
+"lon": -99.465,
+"st": "TX"
+},
+"LKHC1": {
+"n": "Colorado River at Lake Havasu",
+"lat": 34.3161111111111,
+"lon": -114.156388888889,
+"st": "CA"
+},
+"LKPA3": {
+"n": "Agua Fria River at Lake Pleasant",
+"lat": 33.93055555555556,
+"lon": -112.2772222222222,
+"st": "AZ"
+},
+"LKPC1": {
+"n": "Lake Piru",
+"lat": 34.461388888889,
+"lon": -118.75055555556,
+"st": "CA"
+},
+"LKSM7": {
+"n": "Osage River at Bagnell Dam",
+"lat": 38.2025,
+"lon": -92.62639,
+"st": "MO"
+},
+"LKZM5": {
+"n": "Zumbro River at Lake Zumbro",
+"lat": 44.2128,
+"lon": -92.48,
+"st": "MN"
+},
+"LLCM5": {
+"n": "Rainy River above Namakan Lake at Squirrel Island",
+"lat": 48.4968,
+"lon": -92.65855,
+"st": "MN"
+},
+"LLET2": {
+"n": "North Texas Lakes at Lake Leon",
+"lat": 32.363611111111,
+"lon": -98.675277777778,
+"st": "TX"
+},
+"LMGT2": {
+"n": "North Texas Lakes at Lake Graham",
+"lat": 33.134444444444,
+"lon": -98.613333333333,
+"st": "TX"
+},
+"LMTN1": {
+"n": "Reservoirs at Lake Minatare Reservoir",
+"lat": 41.9183,
+"lon": -103.4886,
+"st": "NE"
+},
+"LMTT2": {
+"n": "Martin Creek at Martin Creek Lake",
+"lat": 32.261666666667,
+"lon": -94.573055555556,
+"st": "TX"
+},
+"LMVT2": {
+"n": "Murvaul Bayou at Lake Murvaul",
+"lat": 32.034444444444,
+"lon": -94.420833333333,
+"st": "TX"
+},
+"LOWI1": {
+"n": "Southwest Idaho Reservoirs at Lake Lowell",
+"lat": 43.58333333333334,
+"lon": -116.7333333333333,
+"st": "ID"
+},
+"LPPT2": {
+"n": "North Texas Lakes at Lake Palo Pinto",
+"lat": 32.6475,
+"lon": -98.268888888889,
+"st": "TX"
+},
+"LPTT2": {
+"n": "Neches River at Lake Palestine",
+"lat": 32.053333333333,
+"lon": -95.436666666667,
+"st": "TX"
+},
+"LRDN7": {
+"n": "Broad River in NC/SC at Lake Lure Dam",
+"lat": 35.425,
+"lon": -82.184166666667,
+"st": "NC"
+},
+"LRRM8": {
+"n": "Red Rock River at Lima Reservoir near Lima",
+"lat": 44.655782,
+"lon": -112.371363,
+"st": "MT"
+},
+"LSFT2": {
+"n": "West Central Texas Lakes at Lake Stamford",
+"lat": 33.0625,
+"lon": -99.579166666667,
+"st": "TX"
+},
+"LSWT2": {
+"n": "West Central Texas Lakes at Lake Sweetwater",
+"lat": 32.438611111111,
+"lon": -100.30333333333,
+"st": "TX"
+},
+"LTLO2": {
+"n": "Medicine Creek at Lake Lawtonka",
+"lat": 34.73618,
+"lon": -98.503391,
+"st": "OK"
+},
+"LTLT2": {
+"n": "North Texas Lakes at New Terrell City Lake",
+"lat": 32.728333333333,
+"lon": -96.173333333333,
+"st": "TX"
+},
+"LVRN6": {
+"n": "Onondaga Lake at Liverpool",
+"lat": 43.100277777778,
+"lon": -76.209444444444,
+"st": "NY"
+},
+"LWFT2": {
+"n": "North Texas Lakes at Lake Weatherford",
+"lat": 32.7725,
+"lon": -97.674444444444,
+"st": "TX"
+},
+"LWWT2": {
+"n": "North Texas Lakes at Lake Waxahachie",
+"lat": 32.341666666667,
+"lon": -96.805,
+"st": "TX"
+},
+"LWYM1": {
+"n": "Lewy Lake at Princeton",
+"lat": 45.225683,
+"lon": -67.577053,
+"st": "ME"
+},
+"MDLT2": {
+"n": "Medina River at Medina Lake",
+"lat": 29.54,
+"lon": -98.933611111111,
+"st": "TX"
+},
+"MEMV1": {
+"n": "Lake Memphremagog at Newport",
+"lat": 44.937777777778,
+"lon": -72.206666666667,
+"st": "VT"
+},
+"METN1": {
+"n": "Snake River at Merritt Dam",
+"lat": 42.635,
+"lon": -100.871666666667,
+"st": "NE"
+},
+"MFCT2": {
+"n": "North Texas Lakes at Moss Lake",
+"lat": 33.773888888889,
+"lon": -97.213888888889,
+"st": "TX"
+},
+"MFDT2": {
+"n": "Colorado River (TX) at Lake Marble Falls",
+"lat": 30.555833333333,
+"lon": -98.257222222222,
+"st": "TX"
+},
+"MFEM2": {
+"n": "North Branch Patapsco River at Liberty Reservoir",
+"lat": 39.388611111111,
+"lon": -76.881388888889,
+"st": "MD"
+},
+"MHDT1": {
+"n": "Clinch River above Melton Hill Dam",
+"lat": 35.882778,
+"lon": -84.297222,
+"st": "TN"
+},
+"MINI1": {
+"n": "Eastern Idaho Reservoirs at Minidoka Dam",
+"lat": 42.669808,
+"lon": -113.483119,
+"st": "ID"
+},
+"MLAW1": {
+"n": "Moses Lake at Moses Lake",
+"lat": 47.10292,
+"lon": -119.3184,
+"st": "WA"
+},
+"MLDN1": {
+"n": "Wehrspann Lake",
+"lat": 41.1727,
+"lon": -96.1508,
+"st": "NE"
+},
+"MMWT2": {
+"n": "North Texas Lakes at Lake Mineral Wells",
+"lat": 32.8166666666667,
+"lon": -98.0416666666667,
+"st": "TX"
+},
+"MSSI3": {
+"n": "Northern Indiana Lakes at Mississinewa Lake",
+"lat": 40.715503222000095,
+"lon": -85.958138882,
+"st": "IN"
+},
+"MTGN7": {
+"n": "Pee Dee River at Lake Tillery",
+"lat": 35.20681,
+"lon": -80.06561,
+"st": "NC"
+},
+"MTKM5": {
+"n": "Lake Minnetonka above Gray's Dam",
+"lat": 44.9536,
+"lon": -93.488,
+"st": "MN"
+},
+"NACC1": {
+"n": "Nacimiento River at Nacimiento Reservoir",
+"lat": 35.757777777778,
+"lon": -120.88361111111,
+"st": "CA"
+},
+"NAST2": {
+"n": "West Central Texas Lakes at Lake Nasworthy",
+"lat": 31.388611111111,
+"lon": -100.47805555556,
+"st": "TX"
+},
+"NHPN7": {
+"n": "Haw River at Jordan Lake",
+"lat": 35.654444444444,
+"lon": -79.068333333333,
+"st": "NC"
+},
+"NKJT1": {
+"n": "Tennessee River above Nickajack Dam (Jasper 5S)",
+"lat": 34.999167,
+"lon": -85.619167,
+"st": "TN"
+},
+"NLSM8": {
+"n": "Milk River at Nelson Reservoir",
+"lat": 48.525833333333,
+"lon": -107.51722222222,
+"st": "MT"
+},
+"NMSI3": {
+"n": "Cicero Creek at Morse Reservoir",
+"lat": 40.0748,
+"lon": -86.0453,
+"st": "IN"
+},
+"NNCT2": {
+"n": "North Texas Lakes at Lake Nocona",
+"lat": 33.8825,
+"lon": -97.6525,
+"st": "TX"
+},
+"NNEO2": {
+"n": "Eastern Oklahoma Lakes at Lake Eucha",
+"lat": 36.375,
+"lon": -94.935,
+"st": "OK"
+},
+"NOTG1": {
+"n": "Nottely River at Nottely Dam",
+"lat": 34.958333333333,
+"lon": -84.088333333333,
+"st": "GA"
+},
+"NRMT1": {
+"n": "Duck River at Normandy Dam",
+"lat": 35.465277777778,
+"lon": -86.246666666667,
+"st": "TN"
+},
+"NRST1": {
+"n": "Clinch River above Norris Dam",
+"lat": 36.2275,
+"lon": -84.093611,
+"st": "TN"
+},
+"NVRN6": {
+"n": "Neversink River at Neversink Reservoir",
+"lat": 41.826944444444,
+"lon": -74.638888888889,
+"st": "NY"
+},
+"NWTO1": {
+"n": "Mahoning River at Lake Milton",
+"lat": 41.127279,
+"lon": -80.977591,
+"st": "OH"
+},
+"OAAN1": {
+"n": "Lake Zorinsky",
+"lat": 41.2175,
+"lon": -96.1611,
+"st": "NE"
+},
+"OCCT1": {
+"n": "Ocoee River above Ocoee Dam #3",
+"lat": 35.040426,
+"lon": -84.466672,
+"st": "TN"
+},
+"ODSI4": {
+"n": "Lake Odessa at Schafer Landing - Port Louisa National Wildlife Refuge",
+"lat": 41.203888888889,
+"lon": -91.118333333333,
+"st": "IA"
+},
+"OKGW1": {
+"n": "Osoyoos Lake at Oroville",
+"lat": 48.95655,
+"lon": -119.4395,
+"st": "WA"
+},
+"OLNI3": {
+"n": "Fall Creek (IN) at Geist Reservoir",
+"lat": 39.9054,
+"lon": -85.9821,
+"st": "IN"
+},
+"OMAN1": {
+"n": "Standing Bear Lake and Dam",
+"lat": 41.315,
+"lon": -96.1216,
+"st": "NE"
+},
+"OVRO2": {
+"n": "North Canadian River at Lake Overholser",
+"lat": 35.486446,
+"lon": -97.666431,
+"st": "OK"
+},
+"OWSN6": {
+"n": "Owasco Lake near Auburn",
+"lat": 42.898888888889,
+"lon": -76.538055555556,
+"st": "NY"
+},
+"PASS1": {
+"n": "Parr Reservoir",
+"lat": 34.261111111111,
+"lon": -81.331944444444,
+"st": "SC"
+},
+"PELS2": {
+"n": "Pelican Lake near Watertown",
+"lat": 44.8647,
+"lon": -97.2117,
+"st": "SD"
+},
+"PEPN6": {
+"n": "East Branch Delaware River at Pepacton Reservoir",
+"lat": 42.077222222222,
+"lon": -74.967777777778,
+"st": "NY"
+},
+"PETW3": {
+"n": "Wisconsin River at Petenwell Dam",
+"lat": 44.0575,
+"lon": -90.0209,
+"st": "WI"
+},
+"PLDN1": {
+"n": "Twin Lakes Reservoir",
+"lat": 40.8253,
+"lon": -96.945,
+"st": "NE"
+},
+"PNTT2": {
+"n": "North Texas Lakes at Lake Tawakoni",
+"lat": 32.808611111111,
+"lon": -95.919444444444,
+"st": "TX"
+},
+"PRRW4": {
+"n": "East Fork Big Goose Creek at Park Reservoir near Big Horn",
+"lat": 44.5694,
+"lon": -107.2119,
+"st": "WY"
+},
+"PSMT2": {
+"n": "North Texas Lakes at Possum Kingdom Lake",
+"lat": 32.872222222222,
+"lon": -98.425555555556,
+"st": "TX"
+},
+"PSZM7": {
+"n": "White River (MO) at Ozark Beach Dam",
+"lat": 36.65972,
+"lon": -93.12583,
+"st": "MO"
+},
+"PTDW4": {
+"n": "Reservoirs at Pathfinder Reservoir",
+"lat": 42.46866,
+"lon": -106.85446,
+"st": "WY"
+},
+"RAYN1": {
+"n": "Branched Oak Reservoir",
+"lat": 40.9736,
+"lon": -96.8508,
+"st": "NE"
+},
+"RGLA1": {
+"n": "Coosa River at Neely Henry Dam",
+"lat": 33.783888888889,
+"lon": -86.052777777778,
+"st": "AL"
+},
+"RLAT2": {
+"n": "Pecos River at Red Bluff Reservoir",
+"lat": 31.901237,
+"lon": -103.9101974,
+"st": "TX"
+},
+"RNDI2": {
+"n": "Big Muddy River at Rend Lake Pool",
+"lat": 38.0375,
+"lon": -88.953333333333,
+"st": "IL"
+},
+"RTDP1": {
+"n": "Central PA Dams  Raystown Dam on Raystown Branch of Juniata River",
+"lat": 40.435,
+"lon": -78.007222222222,
+"st": "PA"
+},
+"SACN6": {
+"n": "Sacandaga River at Conklingville - Gt Sac Lk",
+"lat": 43.315833333333,
+"lon": -73.9275,
+"st": "NY"
+},
+"SBUM8": {
+"n": "Swiftcurrent Creek at Sherburne Reservoir near Babb",
+"lat": 48.828333333333,
+"lon": -113.52111111111,
+"st": "MT"
+},
+"SCIR1": {
+"n": "North Branch Pawtuxet River at Scituate Reservoir",
+"lat": 41.75,
+"lon": -71.58916666666667,
+"st": "RI"
+},
+"SCSM4": {
+"n": "Lake St Clair at St Clair Shores Tidal Gauge",
+"lat": 42.473333333333336,
+"lon": -82.88,
+"st": "MI"
+},
+"SETW4": {
+"n": "North Platte River at Seminoe Reservoir",
+"lat": 42.1558,
+"lon": -106.9081,
+"st": "WY"
+},
+"SFRW1": {
+"n": "Lewis River at Swift Reservoir",
+"lat": 46.062777777778,
+"lon": -122.13111111111,
+"st": "WA"
+},
+"SHDT1": {
+"n": "South Fork Holston River above South Holston Dam",
+"lat": 36.520277777778,
+"lon": -82.095555555556,
+"st": "TN"
+},
+"SKCT2": {
+"n": "Striker Creek at Lake Striker",
+"lat": 31.934083,
+"lon": -94.975656,
+"st": "TX"
+},
+"SKRW1": {
+"n": "Skookumchuck Reservoir",
+"lat": 46.785778,
+"lon": -122.717627,
+"st": "WA"
+},
+"SMIV2": {
+"n": "Roanoke River at Smith Mountain Lake",
+"lat": 37.02,
+"lon": -79.53,
+"st": "VA"
+},
+"SMKT2": {
+"n": "Millers Creek at Millers Creek Reservoir near Bomarton",
+"lat": 33.408987,
+"lon": -99.388969,
+"st": "TX"
+},
+"SMRC2": {
+"n": "Shadow Mountain Reservoir",
+"lat": 40.2072,
+"lon": -105.8414,
+"st": "CO"
+},
+"SNCG1": {
+"n": "Oconee River at Lake Sinclair",
+"lat": 33.14,
+"lon": -83.203055555556,
+"st": "GA"
+},
+"SNRC1": {
+"n": "San Antonio Reservoir near Bradley",
+"lat": 35.79681667,
+"lon": -120.8857806,
+"st": "CA"
+},
+"SNTN7": {
+"n": "Cheoah river above SANTEETLAH DAM",
+"lat": 35.383333333333,
+"lon": -83.883333333333,
+"st": "NC"
+},
+"SODN6": {
+"n": "Lake America at Sodus Point",
+"lat": 43.2775,
+"lon": -76.9738888888889,
+"st": "NY"
+},
+"SPAO2": {
+"n": "Eastern Oklahoma Lakes at Spavinaw Dam",
+"lat": 36.38314228,
+"lon": -95.0480165,
+"st": "OK"
+},
+"SPGN1": {
+"n": "Bluestem Lake",
+"lat": 40.6289,
+"lon": -96.7888,
+"st": "NE"
+},
+"SPYC2": {
+"n": "South Platte River at Spinney Mountain Reservoir",
+"lat": 38.9721,
+"lon": -105.6218,
+"st": "CO"
+},
+"SRRN4": {
+"n": "Spruce Run Reservoir at Clinton",
+"lat": 40.643611111111,
+"lon": -74.923611111111,
+"st": "NJ"
+},
+"SYOT2": {
+"n": "Wichita River at Lake Kemp",
+"lat": 33.758427,
+"lon": -99.151183,
+"st": "TX"
+},
+"TERG1": {
+"n": "Tallulah River at MATHIS-TERRORA DAM",
+"lat": 34.7656,
+"lon": -83.41673,
+"st": "GA"
+},
+"THLC1": {
+"n": "Lake Tahoe at Tahoe City",
+"lat": 39.1807402,
+"lon": -120.1193583,
+"st": "CA"
+},
+"THYM2": {
+"n": "Deep Creek Lake near Thayerville",
+"lat": 39.51111111111111,
+"lon": -79.29833333333333,
+"st": "MD"
+},
+"TLLA1": {
+"n": "Tallapoosa River at Martin Dam",
+"lat": 32.68,
+"lon": -85.911111111111,
+"st": "AL"
+},
+"TMPS2": {
+"n": "Vermillion River at Lake Thompson",
+"lat": 44.22384,
+"lon": -97.44598,
+"st": "SD"
+},
+"TOPN2": {
+"n": "West Walker River at Topaz Lake",
+"lat": 38.6932333,
+"lon": -119.5203083,
+"st": "NV"
+},
+"TRAN5": {
+"n": "Rio Chama at Heron Dam",
+"lat": 36.665555555556,
+"lon": -106.70361111111,
+"st": "NM"
+},
+"USVC1": {
+"n": "Upper San Leandro Reservoir",
+"lat": 37.7644,
+"lon": -122.0981,
+"st": "CA"
+},
+"UTEN5": {
+"n": "Canadian River at Ute Lake",
+"lat": 35.343055555556,
+"lon": -103.49416666667,
+"st": "NM"
+},
+"VRBA1": {
+"n": "Coosa River at Mitchell Dam",
+"lat": 32.805555555556,
+"lon": -86.445555555556,
+"st": "AL"
+},
+"WBOT1": {
+"n": "Tennessee River above Watts Bar Dam",
+"lat": 35.625556,
+"lon": -84.778889,
+"st": "TN"
+},
+"WCRC2": {
+"n": "Willow Creek (CO) at Willow Creek Reservoir",
+"lat": 40.1537,
+"lon": -105.9775,
+"st": "CO"
+},
+"WDHN2": {
+"n": "Owyhee River at Wildhorse Dam",
+"lat": 41.6874054,
+"lon": -115.8445288,
+"st": "NV"
+},
+"WDMG1": {
+"n": "Oconee River at Lake Oconee",
+"lat": 33.351666666667,
+"lon": -83.161666666667,
+"st": "GA"
+},
+"WGLM1": {
+"n": "West Grand Lake at Grand Lake Stream",
+"lat": 45.181111111111,
+"lon": -67.778055555556,
+"st": "ME"
+},
+"WLHN2": {
+"n": "Walker River at Walker Lake",
+"lat": 38.67667,
+"lon": -118.77111,
+"st": "NV"
+},
+"WLLM8": {
+"n": "Sun River at Willow Creek Reservoir",
+"lat": 47.546666666667,
+"lon": -112.42916666667,
+"st": "MT"
+},
+"WORC2": {
+"n": "Muddy Creek (NC CO) at Wolford Mountain Reservoir",
+"lat": 40.1883,
+"lon": -106.4144,
+"st": "CO"
+},
+"WPKA1": {
+"n": "Coosa River at Jordan Dam",
+"lat": 32.618888888889,
+"lon": -86.255,
+"st": "AL"
+},
+"WPPM7": {
+"n": "St. Francis River at Wappapello Lake Pool",
+"lat": 36.928333333333,
+"lon": -90.284444444444,
+"st": "MO"
+},
+"WRDN4": {
+"n": "Wanaque River at Wanaque Reservoir elevation",
+"lat": 41.045,
+"lon": -74.29527778,
+"st": "NJ"
+},
+"WRSV1": {
+"n": "Little River (Vermont) at Waterbury Reservoir",
+"lat": 44.381666666667,
+"lon": -72.770277777778,
+"st": "VT"
+},
+"WTGT1": {
+"n": "Watauga River above Watauga Dam",
+"lat": 36.324166666667,
+"lon": -82.124166666667,
+"st": "TN"
+},
+"WTRW4": {
+"n": "Laramie River at Wheatland Reservoir No 2",
+"lat": 41.8378,
+"lon": -105.6389,
+"st": "WY"
+},
+"WVRN2": {
+"n": "Walker River at Weber Reservoir",
+"lat": 39.044722222222,
+"lon": -118.85916666667,
+"st": "NV"
+},
+"WWCG1": {
+"n": "Flint River (GA) at Lake Blackshear",
+"lat": 31.845277777778,
+"lon": -83.940833333333,
+"st": "GA"
+},
+"XSAC1": {
+"n": "San Andreas Lake near Millbrae",
+"lat": 37.602722222222,
+"lon": -122.428222222222,
+"st": "CA"
+},
+"YARW1": {
+"n": "Lewis River at Yale Reservoir",
+"lat": 46.032777777778,
+"lon": -122.31166666667,
+"st": "WA"
+},
+"YNHG1": {
+"n": "Tugalo River at YONAH DAM",
+"lat": 34.679722222222,
+"lon": -83.33,
+"st": "GA"
+}
+}

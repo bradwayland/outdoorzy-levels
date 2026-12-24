@@ -9,3 +9,6 @@ hydropower, the Corps' pool marks, and a 45-day daily history.
 
 Data is provisional and comes from the U.S. Army Corps of Engineers. Always check official sources before
 making safety decisions on the water.
+
+
+`data/noaa.json` adds lakes the Corps doesn't run (TVA, utility and state reservoirs) from National Weather Service gauges listed in `data/nwps_gauges.json`, in the same format.

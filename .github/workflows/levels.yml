@@ -22,6 +22,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/fetch_levels.py
+      - run: python scripts/fetch_nwps.py data/nwps_gauges.json data
       - name: Commit
         run: |
           git config user.name "Outdoorzy levels"
