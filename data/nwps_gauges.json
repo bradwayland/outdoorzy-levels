@@ -263,12 +263,6 @@
 "lon": -83.938888888889,
 "st": "NC"
 },
-"CHOT2": {
-"n": "Frio River at Choke Canyon Dam",
-"lat": 28.483611111111,
-"lon": -98.245555555556,
-"st": "TX"
-},
 "CHPS1": {
 "n": "Lake Greenwood",
 "lat": 34.172778,
@@ -599,12 +593,6 @@
 "lon": -104.7633,
 "st": "WY"
 },
-"GNVN6": {
-"n": "Seneca Lake at Geneva",
-"lat": 42.868,
-"lon": -76.941,
-"st": "NY"
-},
 "GPLT2": {
 "n": "Colorado River (TX) at Lake LBJ",
 "lat": 30.555833333333,
@@ -802,12 +790,6 @@
 "lat": 42.65,
 "lon": -77.076111111111,
 "st": "NY"
-},
-"KNGN1": {
-"n": "North Platte River at Kingsley Dam",
-"lat": 41.2116666666667,
-"lon": -101.671666666667,
-"st": "NE"
 },
 "KNUM5": {
 "n": "Cass Lake at Bimijiwan (Knutson) Dam",
@@ -1408,12 +1390,6 @@
 "lat": 46.785778,
 "lon": -122.717627,
 "st": "WA"
-},
-"SMIV2": {
-"n": "Roanoke River at Smith Mountain Lake",
-"lat": 37.02,
-"lon": -79.53,
-"st": "VA"
 },
 "SMKT2": {
 "n": "Millers Creek at Millers Creek Reservoir near Bomarton",
